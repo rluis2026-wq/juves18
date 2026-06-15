@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="#eef2f3"/>
+  <rect x="80" y="80" width="740" height="740" fill="#f7f7f7" stroke="#111" stroke-width="6"/>
+  <path d="M286 210h328l46 430c5 48-31 90-80 90H320c-49 0-85-42-80-90l46-430z" fill="#16263a" stroke="#111" stroke-width="8"/>
+  <path d="M300 210h300v74H300z" fill="#1c324d"/>
+  <path d="M315 238h270" stroke="#75c7ef" stroke-width="12"/>
+  <path d="M278 642h344" stroke="#75c7ef" stroke-width="14"/>
+  <path d="M348 220l-32 498" stroke="#75c7ef" stroke-width="16"/>
+  <path d="M552 220l32 498" stroke="#75c7ef" stroke-width="16"/>
+  <g transform="translate(350 470)">
+    <path d="M55 0l14 30 33 4-24 23 6 33-29-16-30 16 6-33L7 34l33-4z" fill="#d6b25e"/>
+    <rect x="24" y="94" width="62" height="76" rx="6" fill="#d6b25e"/>
+    <path d="M35 110h40v44H35z" fill="#75c7ef"/>
+    <path d="M43 110v44M55 110v44M67 110v44" stroke="#fff" stroke-width="5"/>
+  </g>
+  <text x="450" y="795" text-anchor="middle" font-family="Arial Black, Arial" font-size="46" fill="#111">ARGENTINA 26</text>
+</svg>

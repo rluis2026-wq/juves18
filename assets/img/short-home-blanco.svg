@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+  <rect width="900" height="900" fill="#e9eef1"/>
+  <rect x="80" y="80" width="740" height="740" fill="#fff" stroke="#111" stroke-width="6"/>
+  <path d="M286 210h328l46 430c5 48-31 90-80 90H320c-49 0-85-42-80-90l46-430z" fill="#fbfbfb" stroke="#111" stroke-width="8"/>
+  <path d="M300 210h300v74H300z" fill="#fff"/>
+  <path d="M315 238h270" stroke="#d9d9d9" stroke-width="12"/>
+  <path d="M278 642h344" stroke="#16263a" stroke-width="14"/>
+  <path d="M348 220l-32 498" stroke="#16263a" stroke-width="12"/>
+  <path d="M552 220l32 498" stroke="#16263a" stroke-width="12"/>
+  <path d="M370 220l-28 498M530 220l28 498" stroke="#75c7ef" stroke-width="7"/>
+  <g transform="translate(340 475)">
+    <rect x="24" y="94" width="62" height="76" rx="6" fill="#d6b25e"/>
+    <path d="M35 110h40v44H35z" fill="#75c7ef"/>
+    <path d="M43 110v44M55 110v44M67 110v44" stroke="#fff" stroke-width="5"/>
+  </g>
+  <text x="450" y="795" text-anchor="middle" font-family="Arial Black, Arial" font-size="44" fill="#111">HOME BLANCO</text>
+</svg>
